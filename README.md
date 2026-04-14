@@ -1,0 +1,2 @@
+- Esse é um projeto de um site que realizei utilizando HTML, CSS e JS para apresentar o meu perfil profissional e meus portfólios.
+- Espero que goste!
